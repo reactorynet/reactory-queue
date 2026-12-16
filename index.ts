@@ -7,6 +7,7 @@ import routes from './routes';
 import services from './services';
 import translations from './i18n';
 import workflows from './workflow';
+import env from './env';
 
 const ReactoryQueue: Reactory.Server.IReactoryModule = {
   id: 'reactory-queue',
@@ -16,6 +17,7 @@ const ReactoryQueue: Reactory.Server.IReactoryModule = {
   description: 'Reactory Queue abstraction',
   dependencies: ['core.ReactoryServer@1.0.0'],
   priority: 2,
+  env,
   graphDefinitions: graph,
   workflows,
   forms,
